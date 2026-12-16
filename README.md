@@ -1,7 +1,4 @@
 # FileCrypt
-A Python-based CLI tool implementing hybrid cryptography with AES-256-GCM, RSA-3072, password-based key derivation using scrypt, and authenticated chunked file processing.
-# Secure File Encryption Tool
-
 A Python command-line tool that protects sensitive files using **hybrid cryptography (AES-256-GCM + RSA-3072)**, with password-protected key storage and built-in integrity verification.
 
 Built as a hands-on security project to practise applied cryptography: authenticated encryption, key management, password-based key derivation and tamper detection.
