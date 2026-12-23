@@ -105,6 +105,4 @@ sfet/
 tests/        unit tests
 ```
 
-## Skills demonstrated
 
-Applied cryptography (AES-256-GCM, RSA-OAEP, scrypt, SHA-256), secure key management, authenticated encryption design, secure file handling, input validation, Python CLI development, unit testing.
